@@ -4,5 +4,9 @@ __pycache__/
 *.pyc
 *.egg-info/
 .DS_Store
+.streamlit/
+.coverage
+htmlcov/
+.mypy_cache/
 daily_planner.db
 .env
